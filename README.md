@@ -6,10 +6,9 @@ Your Android Service Toolkit !
 A powerful Termux-based tool designed to bring PC-like servicing and capabilities to your Android device through OTG.
 
 Exclusive: 
-- Brom TOOLS ( NOT TESTED YET )
-- ODIN TOOLS ( NOT TESTED YET )
-- EDL TOOLS  ( NOT TESTED YET )
-- MITOOLS
+
+- Detection Tools !
+- MITOOLS !
 
 ---
 
